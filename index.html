@@ -733,8 +733,7 @@
       <div class="reveal in">
         <div class="label">Full-stack engineer</div>
         <h1>Ariel Chama <span class="dim">— I build systems end to end.</span></h1>
-        <p class="hero-sub">Backend and frontend, but I don't split care between them. Most engineers save their
-          attention for the backend and ship the interface last, tired. I don't.</p>
+        <p class="hero-sub">Engineering products that feel simple, even when they aren't.</p>
         <div class="btnrow">
           <a href="#work" class="btn-primary">See the work</a>
           <a href="assets/CV_arielchama.pdf" class="btn-ghost">Download CV</a>
@@ -756,12 +755,21 @@
     </div>
   </section>
 
-  <section id="about" class="thesis">
+  <section id="about">
     <div class="label">About</div>
-    <p class="reveal">I'm a full-stack engineer — backend and frontend, no strong lean toward design. What sets how I
-      work apart is that I don't treat the interface as the last, rushed step of a backend project. Loading states,
-      error messages, edge cases in a form — I build those with the same care I put into the API and the database,
-      because the person using the product doesn't experience your architecture. They experience the screen.</p>
+    <div class="stack-wrap">
+      <div class="stack-copy reveal">
+        <p class="reveal">I'm a software engineer focused on building products from idea to production. I care about
+          architecture, performance and user experience equally, because users don't separate software into frontend and
+          backend—they simply expect it to work.</p>
+        <ul class="layer-list" id="layerList">
+          <li data-layer="0"><span>Client / UI</span><span class="mono">react · ts</span></li>
+          <li data-layer="1"><span>API layer</span><span class="mono">node · rest</span></li>
+          <li data-layer="2"><span>Data layer</span><span class="mono">sql · cache</span></li>
+        </ul>
+      </div>
+      <canvas id="stackCanvas"></canvas>
+    </div>
   </section>
 
   <section id="tools">
@@ -806,25 +814,6 @@
     </div>
   </section>
 
-  <section id="how-i-think">
-    <div class="label">How I think</div>
-    <h2 class="section-title reveal">One system, three layers. I own all of them.</h2>
-    <div class="stack-wrap">
-      <div class="stack-copy reveal">
-        <p>Scroll through this section. The stack below splits into its real layers — client, API, database — the way I
-          actually think about where a bug or a bottleneck lives.</p>
-        <p>The top layer stays visible longer than the others. That's on purpose: it's the layer the user actually sees,
-          so it's the one I don't skip on.</p>
-        <ul class="layer-list" id="layerList">
-          <li data-layer="0"><span>Client / UI</span><span class="mono">react · ts</span></li>
-          <li data-layer="1"><span>API layer</span><span class="mono">node · rest</span></li>
-          <li data-layer="2"><span>Data layer</span><span class="mono">sql · cache</span></li>
-        </ul>
-      </div>
-      <canvas id="stackCanvas"></canvas>
-    </div>
-  </section>
-
   <section id="work">
     <div class="label">Selected work</div>
     <h2 class="section-title reveal">A mix of product, design and mobile work.</h2>
@@ -837,6 +826,18 @@
     </div>
 
     <div class="work-grid" id="workGrid">
+      <div class="work-card reveal" data-cat="web">
+        <img src="https://arielchama.github.io/assets/images/project_cpresolver.png" alt="CPresolver">
+        <div class="work-card-body">
+          <span class="cat">Web</span>
+          <h3>CPresolver</h3>
+          <p>A software agency website designed to establish credibility and convert visitors into clients. Built with a
+            strong focus on performance, modern UI, SEO and a scalable architecture that supports future products and
+            services.</p>
+          <a href="https://cpresolver.com" target="_blank">View live ↗</a>
+        </div>
+      </div>
+
       <div class="work-card reveal" data-cat="web">
         <img src="https://arielchama.github.io/assets/images/project_athsec.png" alt="Athsec">
         <div class="work-card-body">
@@ -877,13 +878,14 @@
         </div>
       </div>
 
-      <div class="work-card reveal" data-cat="web">
-        <img src="https://arielchama.github.io/assets/images/project_codar.png" alt="Codar challenge">
+      <div class="work-card reveal" data-cat="mobile">
+        <img src="https://arielchama.github.io/assets/images/project_ondish.png" alt="Food delivery app">
         <div class="work-card-body">
-          <span class="cat">Web</span>
-          <h3>Codar</h3>
-          <p>Coding challenge from DevChallenge, solved end to end — logic and interface both from scratch.</p>
-          <a href="https://github.com/ArielChama/Codar" target="_blank">Source ↗</a>
+          <span class="cat">Mobile</span>
+          <h3>Ondish</h3>
+          <p>A restaurant ordering platform that allows customers to browse menus, place orders and pay directly from
+            their phones. Built with scalability and a smooth user experience as the main priorities.</p>
+          <a href="https://ondishfoods.pt/" target="_blank">Source ↗</a>
         </div>
       </div>
 
@@ -914,19 +916,16 @@
     <h2 class="section-title reveal">What I take on, specifically.</h2>
     <div class="services-grid">
       <div class="service-card reveal">
-        <span class="mono">01</span>
         <h3>Full-stack development</h3>
         <p>Database schema, API, and the interface on top — built by the same person, so nothing gets lost between
           layers.</p>
       </div>
       <div class="service-card reveal">
-        <span class="mono">02</span>
         <h3>Front-end engineering</h3>
         <p>Interfaces built to hold up under real use: responsive, accessible, fast — not just pixel-accurate in a
           design file.</p>
       </div>
       <div class="service-card reveal">
-        <span class="mono">03</span>
         <h3>API & systems architecture</h3>
         <p>Data models and endpoints designed to scale with the product, instead of needing a rewrite six months in.</p>
       </div>
